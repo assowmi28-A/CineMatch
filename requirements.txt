@@ -1,1 +1,6 @@
+streamlit
+pandas
+requests
+scikit-learn
+python-dotenv
 bcrypt>=4.0
